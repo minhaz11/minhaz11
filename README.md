@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=200&section=header&text=Minhajul%20Islam&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%C2%B7%20Backend%20%26%20Distributed%20Systems&descAlignY=58&descSize=16&animation=fadeIn" alt="Minhajul Islam" width="100%" />
+  <img src="assets/header.svg" alt="Minhajul Islam" width="100%" />
 </p>
 
 <p align="center">
@@ -67,4 +67,4 @@ open_to:     [open-source collaboration, interesting engineering problems]
   <i>Always happy to talk backend, Go, or system design — feel free to reach out on <a href="https://linkedin.com/in/engr-minhaz">LinkedIn</a>.</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
